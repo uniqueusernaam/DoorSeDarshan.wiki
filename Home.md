@@ -1,0 +1,3 @@
+
+# Intro & Purpose
+I’m building a personalized AI news filter for my dad because he was overwhelmed by the amount of news he was consuming. I’m using RSS feeds and Gemini to collect, classify, rank and summarize stories based on his interests, then deliver a short daily digest. I’m also adding a feedback loop so I can learn what he finds useful rather than assuming the AI got personalization right. The goal is simple: more signal, less noise and to protect Dad from information overload without taking away his choice of what to read. 😊
